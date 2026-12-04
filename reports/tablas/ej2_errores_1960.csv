@@ -1,0 +1,3 @@
+,RMSE,MAE,MAPE %
+LSTM,45.7,33.3,6.4
+ingenua (mismo mes 1959),50.7,47.8,10.0
